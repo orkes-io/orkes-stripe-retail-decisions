@@ -1,0 +1,4 @@
+{"id":"T001","message":"Two $35 payments for the same add-on went through today. Can you reverse the duplicate?","gold_intent":"DUPLICATE_CHARGE_CLAIM","difficulty":"obvious","facts_fixture":"S1","requestedCents":0}
+{"id":"T002","message":"I moved to Pro last week. What does the remaining-time line on my invoice mean?","gold_intent":"PRORATION_QUESTION","difficulty":"obvious","facts_fixture":"S3","requestedCents":0}
+{"id":"T003","message":"My card sent two notifications for $49. Please check if I paid twice.","gold_intent":"DUPLICATE_CHARGE_CLAIM","difficulty":"contradictory","facts_fixture":"S8","requestedCents":0}
+{"id":"T004","message":"Could you give me a $15 credit for the downtime?","gold_intent":"REFUND_REQUEST","difficulty":"obvious","facts_fixture":"S7","requestedCents":1500}

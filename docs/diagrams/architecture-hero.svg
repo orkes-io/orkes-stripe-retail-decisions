@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="471" viewBox="0 0 900 471" role="img" aria-labelledby="title description">
+  <title id="title">From ticket to decision</title>
+  <desc id="description">An Orkes Conductor billing workflow: read the ticket, check Stripe, decide, then act.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1"><stop stop-color="#0D1224"/><stop offset="1" stop-color="#1E2941"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1l7 4-7 4" fill="none" stroke="#6B7A99" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  </defs>
+  <rect width="900" height="471" fill="url(#background)"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, Arial, sans-serif">
+    <text x="450" y="143" fill="#F7F7FB" font-size="51" font-weight="750" text-anchor="middle">From ticket to decision</text>
+    <text x="450" y="191" fill="#CCD1DC" font-size="24" text-anchor="middle">Billing support in Orkes Conductor</text>
+    <g stroke="#6B7A99" stroke-width="2" marker-end="url(#arrow)"><path d="M228 307h30"/><path d="M436 307h30"/><path d="M644 307h30"/></g>
+    <g font-size="24" font-weight="650" text-anchor="middle" dominant-baseline="central">
+      <rect x="56" y="260" width="164" height="94" rx="13" fill="#BAAEFF"/><text x="138" y="307" fill="#0D1224">Read ticket</text>
+      <rect x="264" y="260" width="164" height="94" rx="13" fill="#8BE0F7"/><text x="346" y="307" fill="#0D1224">Check Stripe</text>
+      <rect x="472" y="260" width="164" height="94" rx="13" fill="#60D3B3"/><text x="554" y="307" fill="#0D1224">Decision</text>
+      <rect x="680" y="260" width="164" height="94" rx="13" fill="#1E2941" stroke="#60D3B3" stroke-width="2"/><text x="762" y="307" fill="#F7F7FB">Action</text>
+    </g>
+  </g>
+</svg>

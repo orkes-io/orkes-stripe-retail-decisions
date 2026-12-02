@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="892" height="760" viewBox="0 0 892 760" font-family="-apple-system, BlinkMacSystemFont, Arial, sans-serif">
+<defs>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 L 0 40" fill="none" stroke="#1E2941" stroke-width="0.5"/></pattern>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="context-stroke"/></marker>
+</defs>
+<rect width="892" height="760" fill="#0D1224"/>
+<rect width="892" height="760" fill="url(#grid)"/>
+<text x="58" y="54" text-anchor="start" fill="#F7F7FB" font-size="30" font-weight="700">Orkes Conductor workflow</text>
+<path d="M 295.0 159 V 194" fill="none" stroke="#CCD1DC" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 295.0 262 V 297" fill="none" stroke="#CCD1DC" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 295.0 365 V 400" fill="none" stroke="#CCD1DC" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 295.0 468 V 503" fill="none" stroke="#CCD1DC" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 634 331.0 H 532" fill="none" stroke="#8BE0F7" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 271.0 571 Q 271.0 614 170.0 635 V 654" fill="none" stroke="#CCD1DC" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 319.0 571 Q 319.0 614 420.0 635 V 654" fill="none" stroke="#60D3B3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="58" y="91" width="474" height="68" rx="10" fill="#1E2941" stroke="#6B7A99" stroke-width="1.6"/>
+<text x="295.0" y="127" text-anchor="middle" fill="#F7F7FB" font-size="26" font-weight="700">Customer case</text>
+<rect x="58" y="194" width="474" height="68" rx="10" fill="#BAAEFF" stroke="#BAAEFF" stroke-width="1.6"/>
+<text x="295.0" y="230" text-anchor="middle" fill="#0D1224" font-size="26" font-weight="700">Classify intent (AI only)</text>
+<rect x="58" y="297" width="474" height="68" rx="10" fill="#8BE0F7" stroke="#8BE0F7" stroke-width="1.6"/>
+<text x="295.0" y="333" text-anchor="middle" fill="#0D1224" font-size="26" font-weight="700">Check billing records</text>
+<rect x="58" y="400" width="474" height="68" rx="10" fill="#60D3B3" stroke="#60D3B3" stroke-width="1.6"/>
+<text x="295.0" y="436" text-anchor="middle" fill="#0D1224" font-size="26" font-weight="700">Decide with Business Rule</text>
+<rect x="58" y="503" width="474" height="68" rx="10" fill="#1E2941" stroke="#60D3B3" stroke-width="1.6"/>
+<text x="295.0" y="539" text-anchor="middle" fill="#F7F7FB" font-size="26" font-weight="700">Switch on decision</text>
+<rect x="634" y="297" width="202" height="68" rx="10" fill="#1E2941" stroke="#6B7A99" stroke-width="1.6"/>
+<text x="735.0" y="327" text-anchor="middle" fill="#F7F7FB" font-size="20" font-weight="700">Stripe sandbox</text>
+<rect x="58" y="654" width="224" height="68" rx="10" fill="#1E2941" stroke="#6B7A99" stroke-width="1.6"/>
+<text x="170.0" y="685" text-anchor="middle" fill="#F7F7FB" font-size="21" font-weight="700">Return decision</text>
+<rect x="308" y="654" width="224" height="68" rx="10" fill="#1E2941" stroke="#60D3B3" stroke-width="1.6"/>
+<text x="420.0" y="685" text-anchor="middle" fill="#F7F7FB" font-size="21" font-weight="700">Refund step</text>
+<text x="438" y="634" text-anchor="start" fill="#60D3B3" font-size="16" font-weight="700">APPROVE_REFUND</text>
+</svg>
